@@ -35,7 +35,7 @@ exit
 interface gpon_onu-${d.iface}:${d.onu}
   name ${d.user}
   description ${d.desc}
-  tcont 1 profile 
+  tcont 1 profile kusuma
   gemport 1 tcont 1
 exit
 interface vport-${d.iface}.${d.onu}:1
