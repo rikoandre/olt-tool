@@ -35,7 +35,7 @@ exit
 interface gpon_onu-${d.iface}:${d.onu}
   name ${d.user}
   description ${d.desc}
-  tcont 1 profile kusuma
+  tcont 1 profile 
   gemport 1 tcont 1
 exit
 interface vport-${d.iface}.${d.onu}:1
@@ -419,7 +419,7 @@ exit
 interface gpon-onu_${d.iface}:${d.onu}
   name ${d.user}
   description ${d.desc}
-  tcont 1 profile kusuma
+  tcont 1 profile server
   gemport 1 tcont 1
   service-port 1 vport 1 user-vlan 100 vlan 100
 exit
