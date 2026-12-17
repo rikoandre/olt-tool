@@ -81,7 +81,7 @@ function validasiInput(isSecret = false) {
     for (let f of fields) {
         const el = document.getElementById(f.id);
         if (!el || !el.value.trim()) {
-            Swal.fire("Oops!", `${f.name} wajib diisi!`, "warning");
+            Swal.fire("Oops!", `${f.name} wajib di isi BLOK!!!`, "warning");
             return false;
         }
     }
