@@ -502,7 +502,7 @@ interface gpon-onu_${d.iface}:${d.onu}
   name ${d.user}
   description ${d.desc}
   sn-bind enable sn
-  tcont 1 name PPPOE profile metro10
+  tcont 1 name PPPOE profile DDR100
   gemport 1 name PPPOE tcont 1
   switchport mode hybrid vport 1
   service-port 1 vport 1 user-vlan 602 vlan 602
