@@ -122,7 +122,7 @@ function cekIp() {
     let path = getOnuPath(d.iface, d.onu, d.olt);
     let cmd = (d.olt === "c600")
         ? `show gpon remote-onu wan-ip ${path}`
-        : `show gpon remote-onu ip-host ${path}`;
+        : `show gpon remote-onu wan-ip ${path}`;
 
     document.getElementById("output").value = cmd;
 }
